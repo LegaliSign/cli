@@ -1,0 +1,49 @@
+{
+  "name": "@legalisign/cli",
+  "version": "0.1.0",
+  "description": "Official LegaliSign command line: send PDFs for electronic signature and follow them from a terminal",
+  "license": "MIT",
+  "homepage": "https://www.legalisign.com/en/api-reference",
+  "author": {
+    "name": "LegaliSign",
+    "email": "support@legalisign.com",
+    "url": "https://www.legalisign.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LegaliSign/cli.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "legalisign",
+    "electronic-signature",
+    "esignature",
+    "eidas",
+    "pdf",
+    "cli"
+  ],
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "legalisign": "dist/bin.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "pnpm --filter @legalisign/sdk build && tsc --noEmit",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@legalisign/sdk": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "6.0.3"
+  }
+}
